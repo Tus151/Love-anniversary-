@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our First Love Anniversary 💗</title>
+<style>
+:root{--pink:#ff5f91;--deep:#b83268;--cream:#fff7fa}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:linear-gradient(145deg,#fff0f5,#ffe1ec,#fff8f2);color:#71324c;text-align:center;min-height:100vh}
+main{max-width:720px;margin:auto;padding:22px 16px 50px}
+.panel{background:#ffffffd9;border:1px solid #ffd0df;border-radius:24px;padding:24px;margin:18px 0;box-shadow:0 10px 28px #b8326818}
+h1,h2{color:var(--deep)}h1{font-size:clamp(28px,7vw,43px)}p{line-height:1.7}
+.big{font-size:64px}.bouquet{font-size:76px;animation:float 2.4s ease-in-out infinite}
+button{border:0;border-radius:30px;background:linear-gradient(90deg,#ff6e9d,#d94d83);color:white;padding:13px 23px;font-size:16px;cursor:pointer;margin:8px;box-shadow:0 5px 14px #d94d8340}
+button:focus{outline:3px solid #ffc2d6} .hidden{display:none}
+.rose{font-size:58px;animation:sway 2s ease-in-out infinite}
+.note{font-size:clamp(17px,4vw,21px);font-weight:bold;color:#b83268}
+.envelope{font-size:62px;cursor:pointer}
+#letter{display:none;text-align:left;background:#fffaf0;border:1px dashed #e8a6bb;border-radius:16px;padding:20px;margin-top:16px;line-height:1.8}
+#letter[contenteditable="true"]{outline:2px dashed #ff9cbb}
+.hug{font-size:56px;animation:pop 1.2s infinite alternate}
+.gift{font-size:76px;cursor:pointer;display:inline-block;transition:transform .3s}
+.gift:hover{transform:scale(1.08) rotate(-4deg)}
+.chocs{display:none;font-size:48px;animation:pop .5s}
+footer{padding:18px;color:#a44b6d}
+.small{font:14px Arial,sans-serif;color:#9b6579}
+@keyframes float{50%{transform:translateY(-10px)}}@keyframes sway{50%{transform:rotate(9deg) scale(1.05)}}@keyframes pop{to{transform:scale(1.12)}}
+.heart{position:fixed;bottom:-30px;pointer-events:none;animation:rise 4s linear forwards;z-index:5}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style></head>
+<body><main>
+<section class="panel">
+<div class="bouquet">💐</div><h1>A little surprise for you...</h1>
+<p>Made with lots of love, just for my favourite person. 💗</p>
+<button onclick="document.getElementById('rose').scrollIntoView({behavior:'smooth'})">Open your surprise ✨</button>
+</section>
+<section class="panel" id="rose">
+<div class="rose">🌹</div>
+<p class="note">I love youuuuuuuuuuuuu mere cute wife g 🥰 🫂<br>
+I love youuuuuuuuuuuuu forever my heartbeat 💓🎀</p>
+</section>
+<section class="panel">
+<h2>A little love letter 💌</h2><div class="envelope" onclick="openLetter()" aria-label="Open love letter">💌</div>
+<button onclick="openLetter()">Click here</button>
+<div id="letter" contenteditable="true">
+<p><b>To my favourite person, my cute wife 💗</b></p>
+<p>Thank you for coming into my life and making ordinary moments feel special. Your care, your understanding, your little scoldings and your love mean so much to me.</p>
+<p>I may not always find the perfect words, but please know that you are very precious to me. I hope we keep understanding each other, supporting each other and making beautiful memories together.</p>
+<p>I'm so lucky to have you. I love you, today and always. 💕🎀</p>
+<p><b>Forever yours,</b><br>Your favourite silly person 🥰</p>
+<p class="small">You can tap this letter and edit the words. Your changes stay on this page while it remains open.</p>
+</div>
+</section>
+<section class="panel">
+<h2>A warm hug for you 🫂</h2><div class="hug">🫂💗😘</div>
+<p>Sending you the biggest virtual hug and a thousand little kisses! 💞</p>
+</section>
+<section class="panel">
+<h2>One more surprise! 🎁</h2>
+<div class="gift" onclick="openGift()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){openGift()}">🎁</div>
+<p>Tap the gift box to open it!</p>
+<div class="chocs" id="chocs">🍫 🍬 🍫 🍬<p class="note">Sweet treats for my sweetest person! 💝</p></div>
+</section>
+<section class="panel">
+<h2>💓🎀 Happy First Love Anniversary 🎀💓</h2>
+<p class="note">I love you, my wife! 🎀</p>
+<p>I am so lucky to have you in my life. Thank you so, so much for accepting me, understanding me, putting up with my silly behavior, scolding me when I make mistakes, and taking care of every little thing about me. 🤗🧿</p>
+<p>You are truly so adorable 🥰, so wonderful ❤️🌸, a little short-tempered 😁, but even more loving than that. ☺️🎀</p>
+<p>I have always loved you, I love you now, and I will keep loving you forever. 💕🎀</p>
+<p>You are such a special person in my life, and I never want to lose you. ❤️🧿</p>
+<h2>Happy First Love Anniversary, my life! 💓🎀</h2>
+</section>
+<footer>Made with love, just for you. 💗</footer>
+</main>
+<script>
+function openLetter(){const el=document.getElementById('letter');el.style.display='block';el.scrollIntoView({behavior:'smooth',block:'center'});hearts()}
+function openGift(){document.getElementById('chocs').style.display='block';hearts()}
+function hearts(){for(let i=0;i<12;i++){let h=document.createElement('span');h.className='heart';h.textContent=['💗','💕','💖','🌸'][i%4];h.style.left=Math.random()*100+'vw';h.style.fontSize=(18+Math.random()*20)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),4200)}}
+</script></body></html>
