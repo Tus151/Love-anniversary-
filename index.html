@@ -1,78 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our First Love Anniversary 💗</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ff7ab6">
+<title>Happy Birthday, My Princess 💗</title>
 <style>
-:root{--pink:#ff5f91;--deep:#b83268;--cream:#fff7fa}
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:linear-gradient(145deg,#fff0f5,#ffe1ec,#fff8f2);color:#71324c;text-align:center;min-height:100vh}
-main{max-width:720px;margin:auto;padding:22px 16px 50px}
-.panel{background:#ffffffd9;border:1px solid #ffd0df;border-radius:24px;padding:24px;margin:18px 0;box-shadow:0 10px 28px #b8326818}
-h1,h2{color:var(--deep)}h1{font-size:clamp(28px,7vw,43px)}p{line-height:1.7}
-.big{font-size:64px}.bouquet{font-size:76px;animation:float 2.4s ease-in-out infinite}
-button{border:0;border-radius:30px;background:linear-gradient(90deg,#ff6e9d,#d94d83);color:white;padding:13px 23px;font-size:16px;cursor:pointer;margin:8px;box-shadow:0 5px 14px #d94d8340}
-button:focus{outline:3px solid #ffc2d6} .hidden{display:none}
-.rose{font-size:58px;animation:sway 2s ease-in-out infinite}
-.note{font-size:clamp(17px,4vw,21px);font-weight:bold;color:#b83268}
-.envelope{font-size:62px;cursor:pointer}
-#letter{display:none;text-align:left;background:#fffaf0;border:1px dashed #e8a6bb;border-radius:16px;padding:20px;margin-top:16px;line-height:1.8}
-#letter[contenteditable="true"]{outline:2px dashed #ff9cbb}
-.hug{font-size:56px;animation:pop 1.2s infinite alternate}
-.gift{font-size:76px;cursor:pointer;display:inline-block;transition:transform .3s}
-.gift:hover{transform:scale(1.08) rotate(-4deg)}
-.chocs{display:none;font-size:48px;animation:pop .5s}
-footer{padding:18px;color:#a44b6d}
-.small{font:14px Arial,sans-serif;color:#9b6579}
-@keyframes float{50%{transform:translateY(-10px)}}@keyframes sway{50%{transform:rotate(9deg) scale(1.05)}}@keyframes pop{to{transform:scale(1.12)}}
-.heart{position:fixed;bottom:-30px;pointer-events:none;animation:rise 4s linear forwards;z-index:5}
-@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+:root{--pink:#ff5b9f;--deep:#c92e70;--pale:#fff0f7;--ink:#71304e}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:Georgia,serif;color:var(--ink);text-align:center;background:radial-gradient(circle at top,#fff,#ffe3ef 55%,#ffd1e5);overflow-x:hidden}
+button{border:0;border-radius:30px;padding:14px 24px;background:linear-gradient(135deg,#ff8abe,#e83f87);color:#fff;font-size:1rem;font-weight:bold;box-shadow:0 7px 20px #ce397b40;cursor:pointer;margin:10px}
+button:active{transform:scale(.97)} .screen{display:none;min-height:100vh;padding:34px 16px 60px;position:relative;z-index:1;align-items:center;justify-content:center;flex-direction:column}
+.screen.active{display:flex} h1{color:var(--deep);font-size:clamp(2rem,7vw,3.1rem);margin:12px 0}
+.panel{width:min(94vw,680px);padding:24px;background:#ffffffed;border:2px solid #ffb6d2;border-radius:26px;box-shadow:0 14px 38px #b8326820}
+.bouquet{font-size:clamp(6rem,25vw,10rem);filter:drop-shadow(0 8px 9px #d34b8840);animation:float 2.5s ease-in-out infinite}
+.welcome{font-size:clamp(1.1rem,4vw,1.4rem);font-style:italic;max-width:650px}
+.letter{white-space:pre-wrap;text-align:left;line-height:1.85;background:#fff8fb;border:1px dashed #e98ab3;border-radius:18px;padding:20px;margin:18px 0;font-size:1.02rem}
+.kiss{font-size:58px;animation:pop 1s infinite alternate}
+.cake{font-size:clamp(7rem,28vw,11rem);animation:float 2s infinite}
+.candle{font-size:36px;display:inline-block;transition:opacity .7s,transform .7s}
+.candle.out{opacity:.15;transform:scale(.3) translateY(-20px)}
+.gift{font-size:clamp(6rem,25vw,9rem);cursor:pointer;animation:float 1.7s infinite}
+.sweets{font-size:58px;display:none;animation:pop .5s}
+.small{font:13px Arial,sans-serif;color:#9a6079}
+.balloon,.ribbon{position:fixed;z-index:0;pointer-events:none}
+.balloon{bottom:-100px;font-size:34px;animation:rise linear infinite}
+.ribbon{top:-55px;font-size:32px;animation:fall linear infinite}
+@keyframes rise{to{transform:translateY(-120vh) rotate(25deg)}}
+@keyframes fall{to{transform:translateY(120vh) rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes pop{to{transform:scale(1.18)}}
+.confetti{position:fixed;top:-30px;font-size:25px;z-index:4;pointer-events:none;animation:confetti 3.5s linear forwards}
+@keyframes confetti{to{transform:translateY(115vh) rotate(700deg);opacity:.1}}
+.firework{position:fixed;font-size:35px;z-index:5;pointer-events:none;animation:burst 1.7s ease-out forwards}
+@keyframes burst{0%{transform:scale(.1);opacity:0}35%{transform:scale(1.5);opacity:1}100%{transform:scale(.5);opacity:0}}
+.hidden{display:none!important}
 </style></head>
-<body><main>
-<section class="panel">
-<div class="bouquet">💐</div><h1>A little surprise for you...</h1>
-<p>Made with lots of love, just for my favourite person. 💗</p>
-<button onclick="document.getElementById('rose').scrollIntoView({behavior:'smooth'})">Open your surprise ✨</button>
+<body>
+<div id="decor"></div>
+
+<section id="home" class="screen active">
+ <div class="bouquet">💐</div>
+ <h1>A Bouquet for You</h1>
+ <p class="welcome">“With so much love, these flowers are for our most precious flower.”</p>
+ <p>Made with all my love 💗</p>
+ <button onclick="show('letterScreen')">💌 Open Your Letter</button>
 </section>
-<section class="panel" id="rose">
-<div class="rose">🌹</div>
-<p class="note">I love youuuuuuuuuuuuu mere cute wife g 🥰 🫂<br>
-I love youuuuuuuuuuuuu forever my heartbeat 💓🎀</p>
+
+<section id="letterScreen" class="screen">
+ <h1>A Little Letter for You 💌</h1><div class="kiss">😘</div>
+ <div class="panel">
+  <div class="letter">Happy happy birthday my cute princess 💫 ✨
+
+Of all the days in the year, this one is my favourite, because it gave me you. Happy Birthday! 💕🎀
+
+Hey aap ke birthday par aap se milna tha, aur bahut saari baatein karni thi 🤗, aap ke birthday ko special banana tha 🧿, aap ke face par ki vo pyari smile dekhni thi 💓☺️.
+Par koi nahi, next time ham jarur aap ke birthday par aap ke saath honge 🫂 🧿
+
+Vese madam g, ab aap ek year bade ho gaye hai, par aap jitne bhi bade ho jao, harkatein to bachchon vali hi rahne vali hai 😄❤️
+
+Hamari pyaari wife g ko Happy happy vala birthday ✨🧿
+Happy birthday my princess 💫
+I love youuuuuuuuuuuuu forever 💓 🎀</div>
+  <button onclick="show('cakeScreen')">🎂 Click Here</button>
+ </div>
 </section>
-<section class="panel">
-<h2>A little love letter 💌</h2><div class="envelope" onclick="openLetter()" aria-label="Open love letter">💌</div>
-<button onclick="openLetter()">Click here</button>
-<div id="letter" contenteditable="true">
-<p><b>To my favourite person, my cute wife 💗</b></p>
-<p>Thank you for coming into my life and making ordinary moments feel special. Your care, your understanding, your little scoldings and your love mean so much to me.</p>
-<p>I may not always find the perfect words, but please know that you are very precious to me. I hope we keep understanding each other, supporting each other and making beautiful memories together.</p>
-<p>I'm so lucky to have you. I love you, today and always. 💕🎀</p>
-<p><b>Forever yours,</b><br>Your favourite silly person 🥰</p>
-<p class="small">You can tap this letter and edit the words. Your changes stay on this page while it remains open.</p>
-</div>
+
+<section id="cakeScreen" class="screen">
+ <h1>Happy Birthday, My Princess! 🎉</h1>
+ <p>Make a wish, my princess! 💗</p>
+ <div><span id="candles" class="candle">🕯️ 🕯️ 🕯️</span></div>
+ <div class="cake">🎂</div>
+ <button onclick="celebrate()">🎊 Celebrate!</button>
+ <p id="cakeNote" class="small">Tap to start the birthday tune and celebration.</p>
+ <button onclick="show('giftScreen')">Open Your Gift 🎁</button>
 </section>
-<section class="panel">
-<h2>A warm hug for you 🫂</h2><div class="hug">🫂💗😘</div>
-<p>Sending you the biggest virtual hug and a thousand little kisses! 💞</p>
+
+<section id="giftScreen" class="screen">
+ <h1>A Little Gift for You 🎁</h1><p>Tap the gift box to open it!</p>
+ <div class="gift" onclick="openGift()">🎁</div>
+ <div id="sweets" class="sweets">🍫 🍬 🍫 🍭 🍬</div>
+ <p id="giftText">A sweet surprise, just for you! 💗</p>
+ <button onclick="show('finalScreen')">One Last Surprise ✨</button>
 </section>
-<section class="panel">
-<h2>One more surprise! 🎁</h2>
-<div class="gift" onclick="openGift()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){openGift()}">🎁</div>
-<p>Tap the gift box to open it!</p>
-<div class="chocs" id="chocs">🍫 🍬 🍫 🍬<p class="note">Sweet treats for my sweetest person! 💝</p></div>
+
+<section id="finalScreen" class="screen">
+ <div style="font-size:68px">🎆💖🎇</div>
+ <h1>I Love You My Princess 💗</h1>
+ <p>You make every moment more beautiful. Keep smiling, always! 🌷</p>
+ <div style="font-size:55px">💞✨💞</div>
+ <button onclick="location.reload()">Replay Surprise 💗</button>
 </section>
-<section class="panel">
-<h2>💓🎀 Happy First Love Anniversary 🎀💓</h2>
-<p class="note">I love you, my wife! 🎀</p>
-<p>I am so lucky to have you in my life. Thank you so, so much for accepting me, understanding me, putting up with my silly behavior, scolding me when I make mistakes, and taking care of every little thing about me. 🤗🧿</p>
-<p>You are truly so adorable 🥰, so wonderful ❤️🌸, a little short-tempered 😁, but even more loving than that. ☺️🎀</p>
-<p>I have always loved you, I love you now, and I will keep loving you forever. 💕🎀</p>
-<p>You are such a special person in my life, and I never want to lose you. ❤️🧿</p>
-<h2>Happy First Love Anniversary, my life! 💓🎀</h2>
-</section>
-<footer>Made with love, just for you. 💗</footer>
-</main>
+
 <script>
-function openLetter(){const el=document.getElementById('letter');el.style.display='block';el.scrollIntoView({behavior:'smooth',block:'center'});hearts()}
-function openGift(){document.getElementById('chocs').style.display='block';hearts()}
-function hearts(){for(let i=0;i<12;i++){let h=document.createElement('span');h.className='heart';h.textContent=['💗','💕','💖','🌸'][i%4];h.style.left=Math.random()*100+'vw';h.style.fontSize=(18+Math.random()*20)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),4200)}}
+const ids=['home','letterScreen','cakeScreen','giftScreen','finalScreen'];
+function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle('active',x===id));if(id==='finalScreen')fireworks(30);}
+const symbols=['🎈','🎈','🎀','💗','🎈','🎊'];
+for(let i=0;i<34;i++){
+ const e=document.createElement('div');e.className=i%3===0?'ribbon':'balloon';e.textContent=symbols[i%symbols.length];
+ e.style.left=Math.random()*100+'vw';e.style.animationDuration=(9+Math.random()*13)+'s';e.style.animationDelay=(-Math.random()*18)+'s';document.getElementById('decor').appendChild(e);
+}
+let audioCtx;
+function playTune(){
+ const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+ audioCtx=audioCtx||new AC();if(audioCtx.state==='suspended')audioCtx.resume();
+ // Original cheerful instrumental birthday melody; no external audio or copyrighted recording.
+ const notes=[[523,0,.22],[523,.27,.22],[587,.54,.42],[523,1.02,.42],[698,1.5,.42],[659,1.98,.75],[523,2.85,.22],[523,3.12,.22],[587,3.39,.42],[523,3.87,.42],[784,4.35,.42],[698,4.83,.75],[523,5.7,.22],[523,5.97,.22],[1047,6.24,.42],[880,6.72,.42],[698,7.2,.42],[659,7.68,.42],[587,8.16,.75]];
+ const start=audioCtx.currentTime+.05;
+ notes.forEach(([f,t,d])=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,start+t);g.gain.exponentialRampToValueAtTime(.12,start+t+.025);g.gain.exponentialRampToValueAtTime(.0001,start+t+d);o.connect(g);g.connect(audioCtx.destination);o.start(start+t);o.stop(start+t+d+.03);});
+}
+function celebrate(){
+ playTune();confetti(55);fireworks(18);
+ document.getElementById('cakeNote').textContent='🎶 Your birthday tune is playing! Make a wish! 💗';
+ const c=document.getElementById('candles');setTimeout(()=>{c.classList.add('out');c.textContent='✨ Candles blown out! ✨';},2200);
+}
+function confetti(n){for(let i=0;i<n;i++){const e=document.createElement('div');e.className='confetti';e.textContent=['🎊','🎉','💗','✨','🎀'][i%5];e.style.left=Math.random()*100+'vw';e.style.animationDelay=(Math.random()*.9)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),4200);}}
+function fireworks(n){for(let i=0;i<n;i++){const e=document.createElement('div');e.className='firework';e.textContent=['🎆','🎇','✨','🎊'][i%4];e.style.left=Math.random()*94+'vw';e.style.top=Math.random()*75+'vh';e.style.animationDelay=(Math.random()*1.3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),3200);}}
+function openGift(){document.getElementById('sweets').style.display='block';document.getElementById('giftText').textContent='A box full of sweetness, hugs and love, just for you! 🍫🍬💗';confetti(20);}
 </script></body></html>
